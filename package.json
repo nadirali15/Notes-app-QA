@@ -1,0 +1,24 @@
+{
+  "name": "refocus-notes-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Automation Engineer take-home exercise against ExpandTesting Notes.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui tests/integration",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "ci": "npm run typecheck && npm test",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^25.9.3",
+    "typescript": "^5.5.4"
+  }
+}
